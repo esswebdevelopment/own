@@ -1,0 +1,96 @@
+@font-face{font-family:Saans;font-weight:400;font-display:swap;src:url(/fonts/Saans-TRIAL-Regular.otf) format("opentype")}
+@font-face{font-family:Saans;font-weight:500;font-display:swap;src:url(/fonts/Saans-TRIAL-Medium.otf) format("opentype")}
+@font-face{font-family:Saans;font-weight:600;font-display:swap;src:url(/fonts/Saans-TRIAL-SemiBold.otf) format("opentype")}
+@font-face{font-family:Saans;font-weight:700;font-display:swap;src:url(/fonts/Saans-TRIAL-Bold.otf) format("opentype")}
+:root{--paper:#F1F0EB;--sand:#D8CFC0;--stone:#BDB8AD;--moss:#3A4A3F;--ink:#23252A}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{font-family:Saans,system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.45}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--moss);outline-offset:3px}
+.wrap{width:min(1080px,100% - 32px);margin-inline:auto}
+.center{text-align:center}
+section{padding-top:112px}
+h1,h2,h3{font-weight:600;letter-spacing:-.03em;line-height:1.05;text-wrap:balance}
+h1{font-size:clamp(2.7rem,8vw,5.5rem);max-width:12ch;margin:72px auto 20px}
+h2{font-size:clamp(2rem,5vw,3.5rem);margin-bottom:40px}
+h3{font-size:1.6rem;margin-bottom:8px}
+.lead{font-size:1.25rem;margin:0 0 28px}
+.logo{display:inline-block;width:61px;height:22px;background:currentColor;-webkit-mask:url(/logo.png) center/contain no-repeat;mask:url(/logo.png) center/contain no-repeat}
+nav{position:sticky;top:0;z-index:5;background:rgba(241,240,235,.72);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px)}
+nav .wrap{display:flex;justify-content:center;align-items:center;height:56px}
+
+/* Botão grande */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-width:240px;min-height:72px;padding:20px 52px;border:0;border-radius:99px;background:var(--ink);color:var(--paper);font-size:1.2rem;font-weight:500}
+.btn:hover{filter:brightness(1.2)}
+
+.studio{margin-top:56px;background:var(--sand);border-radius:32px;padding:48px 16px 32px}
+.studio>p{margin:24px 0 12px}
+.phone{width:min(300px,100%);aspect-ratio:9/18.5;margin:auto;padding:10px;background:var(--ink);border-radius:48px;box-shadow:0 40px 60px -30px #23252a99}
+.story{position:relative;height:100%;border-radius:39px;overflow:hidden;background:url(/hero.jpg) center/cover,linear-gradient(160deg,var(--stone),var(--moss) 60%,var(--ink))}
+.island{position:absolute;top:10px;left:50%;translate:-50%;width:84px;height:24px;border-radius:99px;background:#000}
+.stk{position:absolute;max-width:80%;font-size:2rem;font-weight:600;line-height:1;letter-spacing:-.04em;color:var(--paper);text-shadow:0 2px 14px #0007;animation:pop .35s cubic-bezier(.3,1.6,.5,1)}
+.p0{top:16%;left:9%;rotate:-6deg}
+.p1{top:36%;right:8%;rotate:5deg;background:var(--paper);color:var(--ink);text-shadow:none;font-size:1.35rem;padding:10px 14px;border-radius:16px}
+.p2{bottom:28%;left:10%}
+.p3{bottom:9%;right:9%;rotate:-4deg;color:var(--sand)}
+@keyframes pop{from{scale:.5;opacity:0}}
+.tray{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;max-width:680px;margin:auto}
+.tray button{border:0;border-radius:99px;padding:10px 16px;background:var(--paper);color:var(--ink)}
+.tray button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+article{border-radius:28px;padding:32px}
+.white{background:#fff}
+.sand{background:var(--sand)}
+
+/* Degradê só nos destaques */
+.moss{color:var(--paper);background:radial-gradient(circle at 85% 10%,#9fb09a,transparent 55%),linear-gradient(150deg,#5f7265,var(--moss) 55%,var(--ink))}
+.ink{color:var(--paper);background:radial-gradient(circle at 10% 0%,#738a78,transparent 55%),linear-gradient(140deg,var(--moss),var(--ink) 70%)}
+
+.bento{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.bento article{min-height:260px;display:flex;flex-direction:column;justify-content:flex-end}
+.bento .wide{grid-column:span 2}
+.bento .wide h3{font-size:clamp(1.8rem,4vw,3rem)}
+.bento article:first-child{background:var(--ink);color:var(--paper)}
+.rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
+.rail article{flex:0 0 min(300px,80%);min-height:300px;background:#fff;scroll-snap-align:start}
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:760px;margin:0 auto 24px;text-align:left}
+.plans article{display:flex;flex-direction:column}
+.plans strong{font-size:3rem;letter-spacing:-.04em;font-weight:600}
+.plans ul{list-style:none;margin:24px 0}
+.plans li{padding:10px 0;border-top:1px solid #8886}
+.plans .btn{margin-top:auto;min-width:0;padding-inline:20px}
+.plans .ink .btn{background:#fff;color:var(--ink)}
+.faq{max-width:760px}
+details{border-top:1px solid var(--stone);padding:20px 0}
+summary{cursor:pointer;font-size:1.15rem;font-weight:500}
+details p{margin-top:8px}
+footer{margin-top:112px;padding:64px 16px;text-align:center;background:var(--ink);color:var(--paper)}
+.state{min-height:100vh;display:grid;place-content:center;gap:16px;text-align:center}
+@media(max-width:720px){
+ section{padding-top:72px}
+ .bento,.plans{grid-template-columns:1fr}
+ .bento .wide{grid-column:auto}
+ header .btn{width:100%}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+
+.gallery-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:24px;margin-bottom:32px}
+.gallery-head h2{margin-bottom:8px}
+.gallery-head .lead{margin:0}
+.gallery-grid{display:grid;grid-template-columns:1.25fr 1fr 1fr 1.25fr 1fr 1.25fr;grid-auto-rows:clamp(130px,17vw,220px);gap:16px}
+.gallery-grid div{border-radius:28px;background-color:var(--sand);background-size:cover;background-position:center}
+.gallery-grid div:nth-child(1),.gallery-grid div:nth-child(4),.gallery-grid div:nth-child(6){grid-row:span 2}
+@media(max-width:720px){
+  .gallery-grid{grid-template-columns:1fr 1fr;grid-auto-rows:180px;grid-auto-flow:dense;gap:12px}
+  .gallery-head .btn{width:100%}
+}
+
+.bento article:nth-child(2){
+  color:var(--paper);
+background:linear-gradient(to top,#23252acc,#23252a00 65%),url(/gallery/grid.png) center/cover;}
+
+.bento article:nth-child(4){
+  background:var(--sand);
+  color:#F2F0EB;
+}

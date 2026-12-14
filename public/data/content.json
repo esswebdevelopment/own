@@ -1,0 +1,22 @@
+{
+"stickers":["Treino pago","Dia de perna","No meu ritmo","Mais uma série","5 km feitos","Foco no processo","Hidrate-se","Recorde novo","Bora treinar","Descanso também é treino"],
+"benefits":[
+ {"t":"Seu treino, com mais estilo","c":"moss wide"},
+ {"t":"","d":"","c":""},
+ {"t":"Own Club","c":"white"},
+ {"t":"Retenha a Atenção","c":"ink wide"}],
+"bonus":[
+ {"t":"Figurinhas extras","d":"Ícones de halteres, tênis, garrafas e mais."},
+ {"t":"Sombras elegantes","d":"Para o texto aparecer bem sobre qualquer foto."},
+ {"t":"Templates no Canva","d":"Stories de treino prontos para editar."},
+ {"t":"Suporte no WhatsApp","d":"Ajuda para usar suas figurinhas."}],
+"plans":[
+ {"name":"Básico","price":"R$ 5,99","url":"#","items":["Pack de figurinhas de treino","Acesso por 6 meses","Suporte por e-mail","Garantia de 7 dias"]},
+ {"name":"Premium","price":"R$ 14,99","url":"#","best":true,"items":["Pack de figurinhas de treino","Os 4 bônus","Acesso vitalício","Atualizações gratuitas","Suporte pelo WhatsApp"]}],
+"faq":[
+ ["Como recebo o acesso?","Após a confirmação do pagamento, você receberá um email imediatamente com o link para acessar e baixar todo o material. O acesso é liberado na hora."],
+ ["E se eu não gostar?","7 dias de garantia. Devolvemos 100% do valor."],
+ ["Funciona em Android?","Sim! As figurinhas funcionam perfeitamente tanto em celulares Android quanto em iPhones (iOS). O processo de copiar e colar direto no Instagram é muito simples em ambos."],
+ ["Preciso baixar um aplicativo pesado?","Não! Você só precisa do Google Drive, que é um aplicativo leve e gratuito. As figurinhas ficam armazenadas no Drive, então não ocupam espaço no seu celular. Sempre que quiser usar, é só copiar e colar diretamente nos seus Stories do Instagram. Além disso, você também recebe um tutorial simples mostrando exatamente como usar."],
+ ["É seguro comprar?", "Sim, utilizamos a Cakto, uma plataforma de pagamentos confiável e segura. Você pode pagar com cartão de crédito, débito ou Pix e modalidades de Apple Pay."]]
+}
